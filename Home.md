@@ -4,4 +4,4 @@ Here's a few pictures of the current functionality:
 * ![Create New List](https://github.com/TommyGJ/ListFull/blob/master/pictures/image1.png)
 * ![Create New List](https://github.com/TommyGJ/ListFull/blob/master/pictures/image2.png)
 * ![Create New List](https://github.com/TommyGJ/ListFull/blob/master/pictures/image3.png)
-* ![Create New List](https://github.com/TommyGJ/ListFull/blob/master/pictures/image41.png)
+* ![Create New List](https://github.com/TommyGJ/ListFull/blob/master/pictures/image4.png)
